@@ -1,0 +1,13 @@
+h1{
+    color: rgb(78, 134, 247);
+}
+h5{
+    color: rgb(78, 134, 247);
+}
+h3{
+    color: rgb(78, 134, 247);
+}
+h4{
+    display: flex;
+    justify-content: end;
+}
